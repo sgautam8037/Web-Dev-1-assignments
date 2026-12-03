@@ -1,4 +1,4 @@
-
+ 
 var quizQuestions = [
   { question: "Number of days in week(number)", answer: "7" },
   { question: "Number of months in year(number)", answer: "12" },
